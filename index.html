@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<html>
+  <head>
+    <link rel="stylesheet" href="style.css">
+    
+    
+   <title> Hand Gesture Testing</title>
+
+  
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/webcamjs/1.0.26/webcam.js"></script>
+  <script src="https://unpkg.com/ml5@0.4.3/dist/ml5.min.js"></script>
+  
+    
+
+    </head>
+  <body>
+    <br><br>
+    <div>
+      <h2>Hand Gesture:</h2><h3 id="handGestureResult"></h3>
+    </div>
+     <br><br>
+
+
+    <div>
+        <label>Webcam</label>
+        <center><div id="camera"></div></center>
+        <br><br>
+        <button onclick="takeSnapshot()">Take photo</button>
+    </div>
+    
+    <br>
+    <br>
+    <br>
+
+    <div>
+        <label>Image</label>
+        <div id="result"></div>
+        <br><br>
+        <button onclick="check()">Detect the thingy</button>
+    </div>
+  </body>
+
+
+
+
+
+<!--This is a comment. Comments are not displayed in the browser-->
+
+
+
+
+
+<script src="main.js"> </script>
+
+</html>
+
+<!--
+👍Ok
+🤞Hopeful
+👌Gottem
+🙏Please
+🖐️Hello
+👎Bad
+-->
